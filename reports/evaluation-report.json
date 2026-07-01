@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "total_cases": 3,
+    "passed_cases": 3,
+    "skill_detection_rate": 1.0,
+    "gap_detection_rate": 1.0,
+    "score_threshold_rate": 1.0,
+    "suggestion_coverage_rate": 1.0,
+    "overall_pass_rate": 1.0,
+    "average_latency_ms": 1.7826253703484933
+  },
+  "results": [
+    {
+      "id": "strong-ai-product-match",
+      "overall_score": 79,
+      "detected_skills": [
+        "python",
+        "fastapi",
+        "streamlit",
+        "docker",
+        "openai api",
+        "rag",
+        "langgraph",
+        "llm",
+        "api design",
+        "ci/cd",
+        "testing"
+      ],
+      "missing_skills": [
+        "vector database"
+      ],
+      "latency_ms": 3.3199579920619726,
+      "skill_detection_passed": true,
+      "gap_detection_passed": true,
+      "score_threshold_passed": true,
+      "suggestion_coverage_passed": true,
+      "passed": true
+    },
+    {
+      "id": "partial-match-with-gaps",
+      "overall_score": 39,
+      "detected_skills": [
+        "python",
+        "sql",
+        "data analysis"
+      ],
+      "missing_skills": [
+        "fastapi",
+        "openai api",
+        "rag",
+        "api design",
+        "prompt engineering",
+        "streamlit",
+        "docker",
+        "ci/cd",
+        "vector database"
+      ],
+      "latency_ms": 1.0819591116160154,
+      "skill_detection_passed": true,
+      "gap_detection_passed": true,
+      "score_threshold_passed": true,
+      "suggestion_coverage_passed": true,
+      "passed": true
+    },
+    {
+      "id": "ats-readability-case",
+      "overall_score": 64,
+      "detected_skills": [
+        "python",
+        "fastapi",
+        "docker",
+        "data analysis",
+        "ci/cd",
+        "testing"
+      ],
+      "missing_skills": [
+        "streamlit",
+        "openai api",
+        "rag",
+        "api design"
+      ],
+      "latency_ms": 0.9459590073674917,
+      "skill_detection_passed": true,
+      "gap_detection_passed": true,
+      "score_threshold_passed": true,
+      "suggestion_coverage_passed": true,
+      "passed": true
+    }
+  ]
+}
