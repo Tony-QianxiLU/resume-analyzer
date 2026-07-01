@@ -7,7 +7,7 @@
     "score_threshold_rate": 1.0,
     "suggestion_coverage_rate": 1.0,
     "overall_pass_rate": 1.0,
-    "average_latency_ms": 1.7826253703484933
+    "average_latency_ms": 1.8514860421419144
   },
   "results": [
     {
@@ -29,7 +29,7 @@
       "missing_skills": [
         "vector database"
       ],
-      "latency_ms": 3.3199579920619726,
+      "latency_ms": 3.6416249349713326,
       "skill_detection_passed": true,
       "gap_detection_passed": true,
       "score_threshold_passed": true,
@@ -55,7 +55,7 @@
         "ci/cd",
         "vector database"
       ],
-      "latency_ms": 1.0819591116160154,
+      "latency_ms": 1.0550420265644789,
       "skill_detection_passed": true,
       "gap_detection_passed": true,
       "score_threshold_passed": true,
@@ -79,7 +79,7 @@
         "rag",
         "api design"
       ],
-      "latency_ms": 0.9459590073674917,
+      "latency_ms": 0.8577911648899317,
       "skill_detection_passed": true,
       "gap_detection_passed": true,
       "score_threshold_passed": true,

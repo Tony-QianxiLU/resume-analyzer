@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/Tony-QianxiLU/resume-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Tony-QianxiLU/resume-analyzer/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Tony-QianxiLU/resume-analyzer)](https://github.com/Tony-QianxiLU/resume-analyzer/releases)
+[![Live Demo](https://img.shields.io/badge/live-demo-ff4b4b)](https://tony-qianxilu-resume-analyzer.streamlit.app/)
 [![Python](https://img.shields.io/badge/python-3.12-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/backend-FastAPI-009688)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/frontend-Streamlit-ff4b4b)](https://streamlit.io/)
@@ -10,6 +11,8 @@
 A production-minded AI Resume Analyzer for job seekers, recruiters, and career consultants. It compares a resume against a job description, produces ATS-style scoring, detects skill gaps, matches keywords, rewrites resume bullets, drafts a cover letter, and generates interview questions.
 
 This project is designed as a practical AI product, not a toy LLM wrapper. It demonstrates business-facing GenAI product thinking: structured analysis, scoring logic, deterministic fallbacks, optional OpenAI enhancement, FastAPI backend, Streamlit frontend, evaluation, tests, CI, Docker, and interview-ready documentation.
+
+Live demo: <https://tony-qianxilu-resume-analyzer.streamlit.app/>
 
 ## Features
 

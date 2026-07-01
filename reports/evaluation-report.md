@@ -9,12 +9,12 @@
 - Score threshold rate: 100%
 - Suggestion coverage rate: 100%
 - Overall pass rate: 100%
-- Average latency: 1.8 ms
+- Average latency: 1.9 ms
 
 ## Case Results
 
 | Case | Skills | Gaps | Score | Suggestions | Latency | Overall score |
 | --- | --- | --- | --- | --- | ---: | ---: |
-| strong-ai-product-match | PASS | PASS | PASS | PASS | 3.3 ms | 79 |
+| strong-ai-product-match | PASS | PASS | PASS | PASS | 3.6 ms | 79 |
 | partial-match-with-gaps | PASS | PASS | PASS | PASS | 1.1 ms | 39 |
 | ats-readability-case | PASS | PASS | PASS | PASS | 0.9 ms | 64 |

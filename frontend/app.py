@@ -31,6 +31,7 @@ API_URL = os.getenv("RESUME_ANALYZER_API_URL")
 
 def main() -> None:
     apply_theme()
+    initialize_inputs()
     render_header()
     demo_mode = st.query_params.get("demo") == "1"
 
@@ -45,6 +46,10 @@ def main() -> None:
         st.metric("Service Layer", "FastAPI")
         st.metric("Interface", "Streamlit")
         st.metric("Analysis Engine", "Rules + Optional LLM")
+        if st.button("Load sample data", width="stretch"):
+            st.session_state["resume_text"] = SAMPLE_RESUME
+            st.session_state["job_text"] = SAMPLE_JOB_DESCRIPTION
+            st.rerun()
 
     resume_text, job_text = input_panel()
     action_left, action_right = st.columns([1, 3])
@@ -60,6 +65,11 @@ def main() -> None:
         with st.spinner("Analyzing resume against job description..."):
             response = run_analysis(resume_text, job_text, use_backend)
         render_analysis(response)
+
+
+def initialize_inputs() -> None:
+    st.session_state.setdefault("resume_text", SAMPLE_RESUME)
+    st.session_state.setdefault("job_text", SAMPLE_JOB_DESCRIPTION)
 
 
 def apply_theme() -> None:
@@ -215,7 +225,7 @@ def input_panel() -> tuple[str, str]:
         resume_upload = st.file_uploader("Upload resume", type=["txt", "pdf"], key="resume")
         resume_text = st.text_area(
             "Resume text",
-            value=SAMPLE_RESUME,
+            key="resume_text",
             height=320,
             label_visibility="collapsed",
         )
@@ -232,7 +242,7 @@ def input_panel() -> tuple[str, str]:
         jd_upload = st.file_uploader("Upload job description", type=["txt", "pdf"], key="jd")
         job_text = st.text_area(
             "Job description text",
-            value=SAMPLE_JOB_DESCRIPTION,
+            key="job_text",
             height=320,
             label_visibility="collapsed",
         )
