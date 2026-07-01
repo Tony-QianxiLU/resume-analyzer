@@ -15,7 +15,7 @@ logging.basicConfig(level=settings.log_level)
 
 app = FastAPI(
     title=settings.app_name,
-    version="0.1.0",
+    version="0.1.1",
     description="AI Resume Analyzer API for ATS-style scoring and GenAI career assistance.",
 )
 app.add_middleware(
